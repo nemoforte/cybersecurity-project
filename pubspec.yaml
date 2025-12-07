@@ -1,14 +1,19 @@
 name: cybersecurity_project
 description: A sample command-line application with basic argument parsing.
 version: 0.0.1
-# repository: https://github.com/my_org/my_repo
+# repository: https://github.com/nemoforte/cybersecurity-project
 
 environment:
   sdk: ^3.2.6
 
-# Add regular dependencies here.
 dependencies:
   args: ^2.4.2
+
+  # Dart package containing utility methods for common cryptographic and blockchain-specific operations.
+  cryptography_utils:
+    git:
+      url: https://github.com/snggle/cryptography_utils.git
+      ref: master
 
 dev_dependencies:
   lints: ^2.1.0

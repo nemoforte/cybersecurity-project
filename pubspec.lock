@@ -41,6 +41,24 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+  cbor:
+    dependency: transitive
+    description:
+      path: "."
+      ref: fork-master
+      resolved-ref: "7bccb46caa85de06b19a391786b3a11fd9415341"
+      url: "https://github.com/CandyLabsIT/cbor.git"
+    source: git
+    version: "6.3.3"
+  codec_utils:
+    dependency: transitive
+    description:
+      path: "."
+      ref: master
+      resolved-ref: a7d50ef04d6c123beb30c1d6b6ad1490dc67c0f9
+      url: "https://github.com/snggle/codec_utils.git"
+    source: git
+    version: "0.0.6"
   collection:
     dependency: transitive
     description:
@@ -49,6 +67,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.18.0"
+  compute:
+    dependency: transitive
+    description:
+      name: compute
+      sha256: b70190d59352a267a9765a77b97d0f619874c84d30c5193ae71050ee22ab2ef7
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.2"
   convert:
     dependency: transitive
     description:
@@ -73,6 +99,31 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.3"
+  cryptography_utils:
+    dependency: "direct main"
+    description:
+      path: "."
+      ref: master
+      resolved-ref: "3602993f87eb20305212aa8613462020dcbb846e"
+      url: "https://github.com/snggle/cryptography_utils.git"
+    source: git
+    version: "0.0.27"
+  decimal:
+    dependency: transitive
+    description:
+      name: decimal
+      sha256: "24a261d5d5c87e86c7651c417a5dbdf8bcd7080dd592533910e8d0505a279f21"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.3"
+  equatable:
+    dependency: transitive
+    description:
+      name: equatable
+      sha256: c2b87cb7756efdf69892005af546c56c0b5037f54d2a88269b4f347a505e3ca2
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.5"
   file:
     dependency: transitive
     description:
@@ -97,6 +148,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.2"
+  hex:
+    dependency: transitive
+    description:
+      name: hex
+      sha256: "4e7cd54e4b59ba026432a6be2dd9d96e4c5205725194997193bf871703b82c4a"
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.2.0"
   http_multi_server:
     dependency: transitive
     description:
@@ -113,6 +172,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.0.2"
+  ieee754:
+    dependency: transitive
+    description:
+      name: ieee754
+      sha256: "7d87451c164a56c156180d34a4e93779372edd191d2c219206100b976203128c"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.3"
   io:
     dependency: transitive
     description:
@@ -137,6 +204,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.1"
+  logger:
+    dependency: transitive
+    description:
+      name: logger
+      sha256: "697d067c60c20999686a0add96cf6aba723b3aa1f83ecf806a8097231529ec32"
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.4.0"
   logging:
     dependency: transitive
     description:
@@ -209,6 +284,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.4"
+  rational:
+    dependency: transitive
+    description:
+      name: rational
+      sha256: cb808fb6f1a839e6fc5f7d8cb3b0a10e1db48b3be102de73938c627f0b636336
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.2.3"
   shelf:
     dependency: transitive
     description:
